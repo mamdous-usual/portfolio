@@ -106,12 +106,11 @@ to see which ideas have stuck around and how technology has changed since then.`
   skills: {
     help: 'tech stack',
     run: () => `${tag('ok', 'Tech skills')}
-${tag('info', 'Languages:')}          Java · JavaScript · TypeScript · Python
-${tag('info', 'Backend:')}            Spring Boot · Spring Security · JPA / Hibernate · REST APIs · JWT · Maven
+    ${tag('info', 'Languages:')}          Python · Java · JavaScript · TypeScript
+    ${tag('info', 'Backend:')}            FastAPI · SQLAlchemy · REST APIs · JWT
 ${tag('info', 'Frontend:')}           React
-${tag('info', 'Databases:')}          PostgreSQL · MySQL · MongoDB
-${tag('info', 'Tools:')}              Git / GitHub · Docker · Linux · Postman · IntelliJ IDEA · VS Code
-${tag('warn', 'Currently learning:')} Backend Engineering`
+    ${tag('info', 'Databases:')}          PostgreSQL
+    ${tag('info', 'Tools:')}              Linux · Docker · Git / GitHub · Postman · VS Code · PyCharm · IntelliJ IDEA`
   },
 
   projects: {
